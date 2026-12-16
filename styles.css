@@ -689,6 +689,24 @@
   font-weight: 800;
 }
 
+.pf-project-list h3 > a,
+.pf-project-list .pf-project-link {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.pf-project-list h3 > a {
+  margin: 0;
+  font: inherit;
+}
+
+.pf-project-list .pf-project-link {
+  display: block;
+  width: fit-content;
+  margin: 0 24px 12px;
+  font-size: 16px;
+}
+
 .pf-project-list p,
 .pf-project-tools {
   position: relative;
